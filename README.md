@@ -122,3 +122,7 @@ See `test/mock_transport/MockTransportDefinition.cpp` for a minimal example.
 ## Tests
 
 `test/byte_transport_test.cpp` uses GoogleTest and the mock transport in `test/mock_transport/` (which is a build target, not a test). Coverage includes add/remove semantics, duplicate registration rejection, listing, and the read-only user view.
+
+## License
+
+This repository is released under the BSD 3-Clause License (SPDX: `BSD-3-Clause`). The full terms are in [`LICENSE`](./LICENSE).
